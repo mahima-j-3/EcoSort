@@ -1,0 +1,23 @@
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded files
+backend/uploads/
+
+# Node
+node_modules/
+dist/
+.parcel-cache/
+
+# Local files
+.DS_Store
+*.log
+**/__pycache__/
