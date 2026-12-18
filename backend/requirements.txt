@@ -8,3 +8,4 @@ pydantic
 google-genai
 email-validator
 PyJWT
+pwdlib[argon2]
