@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 
-const API = "http://127.0.0.1:8001";
+const API = "https://ecosort-r350.onrender.com";
 
 const categories = [
   { name: "Biodegradable", icon: "🍃", color: "green", description: "Food scraps, leaves and other organic waste." },
