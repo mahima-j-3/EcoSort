@@ -25,7 +25,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
     "http://localhost:1234",
-    "http://127.0.0.1:1234"
+    "http://127.0.0.1:1234",
+    "https://eco-sort-ruddy.vercel.app"
 ],
     allow_credentials=True,
     allow_methods=["*"],
